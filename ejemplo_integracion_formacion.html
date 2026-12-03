@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejemplo de mapa interactivo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #1e2b33;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f3f7f9;
+    }
+    main {
+      width: min(1100px, calc(100% - 32px));
+      margin: 40px auto;
+    }
+    h1 { margin-bottom: 8px; color: #005b8f; }
+    p { margin-top: 0; color: #52636d; }
+    .visor {
+      width: 100%;
+      height: min(70vh, 680px);
+      min-height: 460px;
+      border: 0;
+      border-radius: 14px;
+      background: #dbe7ec;
+      box-shadow: 0 12px 35px rgba(19, 55, 75, 0.16);
+    }
+    .local-warning { min-height: 220px; padding: 32px; border: 2px solid #d99a00; border-radius: 14px; background: #fff8df; color: #3d3420; box-shadow: 0 12px 35px rgba(19, 55, 75, 0.12); }
+    .local-warning h2 { margin-top: 0; color: #7a5100; }
+    .local-warning code { padding: 2px 6px; background: #f1e4b9; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mapa interactivo de ejemplo</h1>
+    <p>Utilice el panel del visor para cambiar el mapa base y consultar las capas disponibles.</p>
+    <iframe
+      class="visor"
+      title="Mapa interactivo de Canarias"
+      data-src="/?config=/config/ejemplo-formacion.json&amp;lat=28.40&amp;lng=-14.05&amp;zoom=9"
+      loading="lazy">
+    </iframe>
+    <noscript>Active JavaScript y abra esta página desde el servidor de desarrollo.</noscript>
+  </main>
+  <script>
+    const viewer = document.querySelector('.visor');
+    if (location.protocol === 'file:') {
+      const warning = document.createElement('section');
+      warning.className = 'local-warning';
+      warning.setAttribute('role', 'alert');
+      warning.innerHTML = `<h2>La plantilla necesita un servidor local</h2><p>Esta página se ha abierto directamente como archivo y así el visor no puede cargar sus módulos ni su configuración.</p><ol><li>Abra una terminal en la carpeta de la plantilla.</li><li>Ejecute <code>npm install</code> la primera vez.</li><li>Ejecute <code>npm run dev</code>.</li><li>Abra la dirección que muestra Vite, terminada en <code>/ejemplo_integracion_formacion.html</code>.</li></ol>`;
+      viewer.replaceWith(warning);
+    } else {
+      viewer.src = viewer.dataset.src;
+    }
+  </script>
+</body>
+</html>

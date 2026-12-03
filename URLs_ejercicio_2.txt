@@ -1,0 +1,10 @@
+EJERCICIO 2.1 - URLS
+
+1. URL para abrir directamente el JSON:
+http://127.0.0.1:5173/config/mi-visor.json
+
+2. URL para abrir el visor utilizando el JSON:
+http://127.0.0.1:5173/?config=/config/mi-visor.json&lat=28.30&lng=-16.60&zoom=10
+
+3. URL de la página HTML:
+http://127.0.0.1:5173/mi_mapa.html
