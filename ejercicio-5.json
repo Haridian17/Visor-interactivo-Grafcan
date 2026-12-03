@@ -1,0 +1,95 @@
+
+{
+  "crs": {
+    "view": "EPSG:32628",
+    "searchCrs": "EPSG:4326"
+  },
+  "ui": {
+    "search": true,
+    "legend": true,
+    "logo": {
+      "src": "https://www.grafcan.es/files/LOGO-GRAFCAN.png",
+      "alt": "GRAFCAN",
+      "href": "https://www.grafcan.es/",
+      "position": "bottom-center",
+      "width": 160,
+      "height": null,
+      "opacity": 0.6,
+      "margin": 16
+    }
+  },
+  "services": [
+    {
+      "id": "mapas_base",
+      "name": "Mapas base",
+      "type": "folder",
+      "expanded": true,
+      "children": [
+        {
+          "id": "BASE_ORTO_WMTS",
+          "name": "Ortofoto",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_Ortofoto",
+          "matrixSet": "EPSG:3857",
+          "format": "image/jpeg",
+          "visible": true,
+          "opacity": 1,
+          "isBase": true,
+          "exclusiveBase": true,
+          "info": false
+        },
+        {
+          "id": "BASE_MTI_WMTS",
+          "name": "MTI",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_MTI",
+          "matrixSet": "EPSG:3857",
+          "format": "image/png",
+          "visible": false,
+          "opacity": 1,
+          "isBase": true,
+          "exclusiveBase": true,
+          "info": false
+        },
+        {
+          "id": "BASE_CA_WMTS",
+          "name": "Callejero",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_CA",
+          "matrixSet": "EPSG:3857",
+          "format": "image/png",
+          "visible": false,
+          "opacity": 1,
+          "isBase": true,
+          "exclusiveBase": true,
+          "info": false
+        }
+      ]
+    },
+    {
+      "id": "INFORMACION_TURISTICA",
+      "name": "Viviendas vacacionales",
+      "type": "folder",
+      "expanded": true,
+      "children": [
+        {
+          "id": "VIVIENDAS_VACACIONALES",
+          "name": "Establecimientos alojativos extrahoteleros viviendas vacacionales",
+          "type": "wms",
+          "url": "https://idecan2.grafcan.es/ServicioWMS/EstablecimientosTuristicos?",
+          "layers": "ALOJATIVOS_EXTRAHOTELERO_VV",
+          "queryLayers": "ALOJATIVOS_EXTRAHOTELERO_VV",
+          "format": "image/png",
+          "visible": true,
+          "opacity": 1,
+          "opacityControl": true,
+          "info": true,
+          "legend": "https://idecan2.grafcan.es/ServicioWMS/EstablecimientosTuristicos?version=1.3.0&service=WMS&request=GetLegendGraphic&layer=ALOJATIVOS_EXTRAHOTELERO_VV&format=image/png&STYLE=default"
+        }
+      ]
+    }
+  ]
+}

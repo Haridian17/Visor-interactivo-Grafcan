@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "B6DF8532-0C28-EDF3-6CB8-0A9A9435994F",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [-17.915364053829993, 28.657105642146295, 0],
+              [-17.91526608455536, 28.657072673520922, 0],
+              [-17.915174319485597, 28.657048825775917, 0],
+              [-17.914563232108893, 28.656838136456415, 0],
+              [-17.914488999497888, 28.656797458015483, 0],
+              [-17.914322454297476, 28.656710546111924, 0],
+              [-17.91422734682628, 28.656660503195067, 0],
+              [-17.914128292757717, 28.656600136013925, 0],
+              [-17.914036415675508, 28.65653674583139, 0],
+              [-17.914340211048877, 28.653958822219803, 0],
+              [-17.91536599888516, 28.653476498290388, 0],
+              [-17.917258168182386, 28.653093631361102, 0],
+              [-17.917270011522834, 28.653127291553023, 0],
+              [-17.919911154961927, 28.657113929962648, 0],
+              [-17.92091937792649, 28.657572418369497, 0],
+              [-17.920288563255426, 28.658427314549943, 0],
+              [-17.916955969682196, 28.65884887891284, 0],
+              [-17.915805174049726, 28.657206995376175, 0],
+              [-17.915364053829993, 28.657105642146295, 0]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "": "<table style='width:100%; border-collapse: collapse; font-family: Verdana, sans-serif; font-size: 12px; border: 1px solid #ccc;'><thead><tr style='background-color: #f2f2f2;'><th style='border: 1px solid #ccc; padding: 8px; text-align: left;'>Concepto</th><th style='border: 1px solid #ccc; padding: 8px; text-align: left;'>Detalle</th></tr></thead><tbody><tr><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Entidad</td><td style='border: 1px solid #ccc; padding: 8px;'>ISTAC - Entidades</td></tr><tr style='background-color: #f9f9f9;'><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Nombre</td><td style='border: 1px solid #ccc; padding: 8px;'>MONTAÑA TENISCA</td></tr><tr><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Ubicación</td><td style='border: 1px solid #ccc; padding: 8px;'>LLANOS DE ARIDANE (LOS) - LA PALMA</td></tr><tr style='background-color: #f9f9f9;'><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Coordenadas</td><td style='border: 1px solid #ccc; padding: 8px; font-size: 11px;'>(-17.9164722846963, 28.6559848469148)</td></tr><tr><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Enlace</td><td style='border: 1px solid #ccc; padding: 8px;'><a href='https://grafcan.es/6o15sUT' target='_blank' style='display: inline-block; padding: 4px 8px; background-color: #0078ff; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;'>Visitar Grafcan</a></td></tr></tbody></table>"
+      }
+    }
+  ]
+}

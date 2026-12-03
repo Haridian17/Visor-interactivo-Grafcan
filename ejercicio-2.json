@@ -1,0 +1,12 @@
+{
+  "crs": { "view": "EPSG:32628", "searchCrs": "EPSG:4326" },
+  "ui": { "search": true, "legend": true, "mouse-over": false },
+  "services": [
+    { "id": "avisos_fitosanitarios", "name": "Avisos fitosanitarios", "type": "folder", "expanded": true, "children": [
+      { "id": "AVISOS_VID_OIDIO", "name": "Oídio en viña", "type": "wms", "url": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios", "layers": "AVISOS_VID_OIDIO", "queryLayers": "AVISOS_VID_OIDIO", "format": "image/png", "visible": true, "opacity": 0.75, "opacityControl": true, "popup": { "mode": "clean-html", "removeHeader": true, "removeFooter": true } }
+    ]},
+    { "id": "mapas_base", "name": "Mapas base", "type": "folder", "expanded": true, "children": [
+      { "id": "BASE_ORTO", "name": "Ortofoto", "type": "wmts", "url": "https://idecan3.grafcan.es/idecanarias/wmts?", "layer": "WMS_Ortofoto", "matrixSet": "GRID_32628", "format": "image/jpeg", "visible": true, "isBase": true, "exclusiveBase": true, "opacityControl": false, "info": false }
+    ]}
+  ]
+}

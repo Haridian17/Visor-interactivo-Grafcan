@@ -1,0 +1,114 @@
+
+{
+  "crs": {
+    "view": "EPSG:32628",
+    "searchCrs": "EPSG:4326"
+  },
+  "ui": {
+    "search": true,
+    "legend": true,
+    "mouse-over": false
+  },
+  "services": [
+    {
+      "id": "RIESGOS_AGRICOLAS",
+      "name": "Riesgos agrícolas",
+      "type": "folder",
+      "expanded": true,
+      "children": [
+        {
+          "id": "AVISOS_PAPA_MILDIU",
+          "name": "Mildiu en papa",
+          "type": "wms",
+          "url": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios",
+          "layers": "AVISOS_PAPA_MILDIU",
+          "queryLayers": "AVISOS_PAPA_MILDIU",
+          "format": "image/png",
+          "visible": true,
+          "opacity": 0.75,
+          "opacityControl": true,
+          "info": true,
+          "legend": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios?version=1.1.1&service=WMS&request=GetLegendGraphic&layer=AVISOS_PAPA_MILDIU&format=image/png&STYLE=default"
+        },
+        {
+          "id": "AVISOS_VID_MILDIU",
+          "name": "Mildiu en viña",
+          "type": "wms",
+          "url": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios",
+          "layers": "AVISOS_VID_MILDIU",
+          "queryLayers": "AVISOS_VID_MILDIU",
+          "format": "image/png",
+          "visible": false,
+          "opacity": 0.65,
+          "opacityControl": true,
+          "info": true,
+          "legend": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios?version=1.1.1&service=WMS&request=GetLegendGraphic&layer=AVISOS_VID_MILDIU&format=image/png&STYLE=default"
+        },
+        {
+          "id": "AVISOS_VID_OIDIO",
+          "name": "Oídio en viña",
+          "type": "wms",
+          "url": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios",
+          "layers": "AVISOS_VID_OIDIO",
+          "queryLayers": "AVISOS_VID_OIDIO",
+          "format": "image/png",
+          "visible": false,
+          "opacity": 0.55,
+          "opacityControl": true,
+          "info": true,
+          "legend": "https://idetenerife.sitcan.es/wms/AvisosFitosanitarios?version=1.1.1&service=WMS&request=GetLegendGraphic&layer=AVISOS_VID_OIDIO&format=image/png&STYLE=default"
+        }
+      ]
+    },
+    {
+      "id": "mapas_base",
+      "name": "Mapas base",
+      "type": "folder",
+      "expanded": true,
+      "children": [
+        {
+          "id": "ORTO",
+          "name": "Ortofoto",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_Ortofoto",
+          "matrixSet": "GRID_32628",
+          "format": "image/jpeg",
+          "visible": true,
+          "isBase": true,
+          "exclusiveBase": true,
+          "opacityControl": false,
+          "info": false
+        },
+        {
+          "id": "MTI",
+          "name": "Mapa topográfico",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_MTI",
+          "matrixSet": "GRID_32628",
+          "format": "image/png",
+          "visible": false,
+          "isBase": true,
+          "exclusiveBase": true,
+          "opacityControl": false,
+          "info": false
+        },
+        {
+          "id": "CA",
+          "name": "Callejero",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_CA",
+          "matrixSet": "GRID_32628",
+          "format": "image/png",
+          "visible": false,
+          "isBase": true,
+          "exclusiveBase": true,
+          "opacityControl": false,
+          "info": false
+        }
+      ]
+    }
+  ]
+}

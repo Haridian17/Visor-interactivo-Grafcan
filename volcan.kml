@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/kml/2.2 https://developers.google.com/kml/schema/kml22gx.xsd">
+<Document>
+<name><![CDATA[volcan]]></name>
+<Placemark>
+	<Style>
+		<IconStyle>
+			<scale>1</scale>
+			<Icon>
+				<href>/maps/icono_volcan.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+
+<Point>
+	<coordinates>-17.86751729683246,28.61440507535149</coordinates>
+</Point>
+
+<ExtendedData>
+    <Data name="">
+      <value><![CDATA[
+        <!-- Imagen superior -->
+        <img style="max-width:500px; display:block; margin-left:auto; margin-right:auto; margin-bottom:15px;" src="/maps/volcan.jpg">
+        
+        <!-- Tabla con estilos en línea forzados para los bordes -->
+        <table style="width:100%; border-collapse: collapse; font-family: Verdana, sans-serif; font-size: 12px; border: 1px solid #ccc;">
+          <thead>
+            <tr>
+              <td colspan="2" style="border: 1px solid #ccc; padding: 8px; font-weight: bold; background-color: #fafafa; text-align: center;">
+                VOLCAN DE TAJOGAITE
+              </td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="border: 1px solid #ccc; padding: 8px; font-weight: bold;">INFORMACION</td>
+              <td style="border: 1px solid #ccc; padding: 8px;">La erupción del volcán Tajogaite, situado en la dorsal de Cumbre Vieja en la isla de La Palma, comenzó el 19 de septiembre de 2021 a las 15:13 horas (hora local). Este evento volcánico se prolongó durante 85 días, finalizando el 13 de diciembre de 2021</td>
+            </tr>
+            <tr style="background-color: #f9f9f9;">
+              <td style="border: 1px solid #ccc; padding: 8px; font-weight: bold; width: 30%;">ENLACE</td>
+              <td style="border: 1px solid #ccc; padding: 8px;">
+                <a href="https://es.wikipedia.org/wiki/Volc%C3%A1n_de_Tajogaite" target="_blank" style="display: inline-block; padding: 4px 8px; background-color: #0078ff; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;">Enlace a Wikipedia</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      ]]></value>
+    </Data>
+  </ExtendedData>
+
+ </Placemark>
+ </Document>
+ </kml>

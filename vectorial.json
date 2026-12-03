@@ -1,0 +1,118 @@
+{
+  "crs": {
+    "view": "EPSG:32628",
+    "searchCrs": "EPSG:4326"
+  },
+  "ui": {
+    "search": true,
+    "legend": true,
+    "mouse-over": false,
+    "logo": {
+      "src": "https://www.grafcan.es/files/LOGO-GRAFCAN.png",
+      "alt": "GRAFCAN",
+      "href": "https://www.grafcan.es/",
+      "position": "bottom-center",
+      "width": 160,
+      "height": null,
+      "opacity": 0.6,
+      "margin": 16
+    }
+  },
+  "services": [
+    {
+      "id": "CAPAS_VECTORIALES",
+      "name": "Helipuerto más cercano al Volcán",
+      "type": "folder",
+      "expanded": true,
+      "children": [
+        {"name": "Volcán de Tajogaite",
+          "id": "PUNTOS",
+         
+          "type": "vector",
+          "format": "kml",
+          "url": "/maps/volcan.kml",
+          "dataCrs": "EPSG:4326",
+          "visible": true,
+          "opacity": 1
+        },
+        {
+            "id": "LINEAS",
+            "name": "Carretera al helipuerto",
+            "type": "vector",
+            "format": "geojson",
+            "url": "/maps/Calle.geojson",
+            "dataCrs": "EPSG:4326",
+            "visible": true,
+            "opacity": 1,
+            "style": {
+                      "stroke": "#ff0000",
+                      "width": 4
+                      }
+        },
+        {
+            "id": "POLIGONOS",
+            "name": "Montaña Tenisca",
+            "type": "vector",
+            "format": "geojson",
+            "url": "/maps/EntidadISTAC.geojson",
+            "dataCrs": "EPSG:4326",
+            "visible": true,
+            "opacity": 1,
+            "legend": "https://formacion.grafcan.es/gmaps/moodle/Leyenda.png",
+            "style": {
+                      "stroke": "#008000",
+                      "width": 4,
+                      "fill": "rgba(255,255,255,0.1)"
+                      }
+         }
+      ]
+    },  
+    {
+      "id": "mapas_base",
+      "name": "Mapas base",
+      "type": "folder",
+      "expanded": true,
+      "children": [
+        {
+          "id": "BASE_ORTO_WMTS",
+          "name": "Ortofoto (IDECanarias)",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_Ortofoto",
+          "matrixSet": "EPSG:3857",
+          "format": "image/jpeg",
+          "visible": true,
+          "opacity": 1,
+          "isBase": true,
+          "info": false
+        },
+        {
+          "id": "BASE_MTI_WMTS",
+          "name": "Mapa Topográfico Integrado (IDECanarias)",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_MTI",
+          "matrixSet": "EPSG:3857",
+          "format": "image/png",
+          "visible": false,
+          "opacity": 1,
+          "isBase": true,
+          "info": false
+        },
+        {
+          "id": "BASE_CA_WMTS",
+          "name": "Callejero (IDECanarias)",
+          "type": "wmts",
+          "url": "https://idecan3.grafcan.es/idecanarias/wmts?",
+          "layer": "WMS_CA",
+          "matrixSet": "EPSG:3857",
+          "format": "image/png",
+          "visible": false,
+          "opacity": 1,
+          "isBase": true,
+          "info": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+3.6
+Considero que no es conveniente iniciar con varias capas activas ya que la información podría super ponerse y resultar confusa para su interpretación. Al tener el usuario que elegir la capa que desea ver evitaría esto y la usaría según sus necesidades.

@@ -1,0 +1,10 @@
+{
+  "ui": { "search": true, "legend": true },
+  "services": [{
+    "id": "capas", "name": "Capas", "type": "folder", "children": [
+      { "id": "repetido", "name": "MOS", "type": "wms", "url": "https://idecan2.grafcan.es/ServicioWMS/MOS", "layers": "MOS", "opacity": 0.5, "opacityControl": true },
+      { "id": "Norepetido", "name": "Ortofoto", "type": "wmts", "url": "https://idecan3.grafcan.es/idecanarias/wmts?", "layer": "WMS_Ortofoto", "matrixSet": "GRID_32628", "visible": true, "isBase": true, "exclusiveBase": true, "opacityControl": false },
+      { "id": "base_mti", "name": "MTI", "type": "wmts", "url": "https://idecan3.grafcan.es/idecanarias/wmts?", "layer": "WMS_MTI", "matrixSet": "GRID_32628", "visible": false, "isBase": true, "exclusiveBase": true, "opacityControl": false }
+    ]
+  }]
+}

@@ -1,0 +1,66 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "7E5FB079-8991-CD06-0C28-79578BA395D6",
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-17.9170711357036, 28.65674374413122, 0],
+            [-17.917000888132872, 28.65679079610364, 0],
+            [-17.916844591616712, 28.65682994298148, 0],
+            [-17.916672333286108, 28.65685887389605, 0],
+            [-17.916474142767935, 28.656865851154265, 0],
+            [-17.916362770203143, 28.656838352403838, 0],
+            [-17.91630313387957, 28.656807352887636, 0],
+            [-17.916256964155174, 28.656756666391555, 0]
+          ],
+          [
+            [-17.916256964155174, 28.656756666391555, 0],
+            [-17.916280222404033, 28.65674477645958, 0],
+            [-17.91629466200048, 28.656729908708343, 0],
+            [-17.916302525745262, 28.65671591057935, 0],
+            [-17.916307895098818, 28.656701239184155, 0],
+            [-17.91631322517448, 28.656685112795557, 0],
+            [-17.916315134312136, 28.656664692606245, 0],
+            [-17.916314630655535, 28.656646508170088, 0],
+            [-17.916312376769433, 28.65662472275265, 0],
+            [-17.91630612100552, 28.656607390188856, 0],
+            [-17.91629821571066, 28.65659009226837, 0],
+            [-17.916284477765576, 28.65657073807902, 0],
+            [-17.916269151761654, 28.656553600966227, 0],
+            [-17.916211585912503, 28.656500983474835, 0],
+            [-17.916199618342418, 28.656485956841923, 0],
+            [-17.916190124038664, 28.65647087781547, 0],
+            [-17.91618223894774, 28.656454308272977, 0],
+            [-17.916177531982875, 28.656433302728196, 0],
+            [-17.916177028354845, 28.656415118289175, 0],
+            [-17.916181452073417, 28.656396099755618, 0],
+            [-17.91619249293725, 28.65637766655501, 0],
+            [-17.916290682120316, 28.65629205913167, 0]
+          ],
+          [
+            [-17.91503176729821, 28.65648671940681, 0],
+            [-17.915226659988278, 28.65657062315864, 0],
+            [-17.915313778828548, 28.656614744378953, 0],
+            [-17.915391300485084, 28.656644644673182, 0],
+            [-17.915550118861635, 28.656696337729784, 0],
+            [-17.915606124151257, 28.6567248081168, 0],
+            [-17.915816603903938, 28.656780076481507, 0],
+            [-17.9159509783478, 28.6567960332004, 0],
+            [-17.91601252377957, 28.65677662996698, 0],
+            [-17.916073904219445, 28.65677323998946, 0],
+            [-17.9167191494807, 28.656766760555627, 0],
+            [-17.916255601408995, 28.656756828352105, 0],
+            [-17.916256964155174, 28.656756666391555, 0]
+          ]
+        ]
+      },
+      "properties": {
+        "": "<table style='width:100%; border-collapse: collapse; font-family: Verdana, sans-serif; font-size: 12px; border: 1px solid #ccc;'><thead><tr style='background-color: #f2f2f2;'><th style='border: 1px solid #ccc; padding: 8px; text-align: left;'>Concepto</th><th style='border: 1px solid #ccc; padding: 8px; text-align: left;'>Detalle</th></tr></thead><tbody><tr><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Tipo vía</td><td style='border: 1px solid #ccc; padding: 8px;'>Calle</td></tr><tr style='background-color: #f9f9f9;'><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Nombre</td><td style='border: 1px solid #ccc; padding: 8px;'>Calle Castillo</td></tr><tr><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Ubicación</td><td style='border: 1px solid #ccc; padding: 8px;'>Los Llanos de Aridane LA PALMA</td></tr><tr style='background-color: #f9f9f9;'><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Coordenadas</td><td style='border: 1px solid #ccc; padding: 8px; font-size: 11px;'>(-17.9160739020734, 28.6567731504722)</td></tr><tr><td style='border: 1px solid #ccc; padding: 8px; font-weight: bold;'>Enlace</td><td style='border: 1px solid #ccc; padding: 8px;'><a href='https://grafcan.es/xyqX2FT' target='_blank' style='display: inline-block; padding: 4px 8px; background-color: #0078ff; color: white; text-decoration: none; border-radius: 4px; font-weight: bold;'>Visitar Grafcan</a></td></tr></tbody></table>"
+      }
+    }
+  ]
+}
